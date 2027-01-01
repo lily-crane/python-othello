@@ -1,0 +1,2 @@
+# python-othello
+pythonOthello
